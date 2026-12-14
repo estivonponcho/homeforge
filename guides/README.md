@@ -34,6 +34,8 @@ Where a guide recommends a tool or book, it links to the relevant
   company's servers — and why it happened at Anthropic and Moonshot AI too.
 - [Is GPT-6 Astra AGI? What "AGI" actually means in 2026](is-gpt-6-astra-agi-2026.md) —
   why nobody agrees on the definition, and what the labs' conflicting reactions reveal.
+- [Model Watch: GPT-6.3 Astra](model-watch-gpt-6-3-astra-2026-12-14.md) — the Persistent
+  mode refresh, and the permission-check regressions OpenAI's own system card admits to.
 - [What a heavy AI workflow actually costs](frontier-model-api-pricing-comparison-2026.md) —
   real pricing math across the four frontier models, including their context-window cost cliffs.
 - [Frontier vs. open-weight in 2026: which should you actually use](frontier-vs-open-weight-decision-guide-2026.md) —
