@@ -17,6 +17,10 @@ Where a guide recommends a tool or book, it links to the relevant
   for covering each new model release.
 - [Model Watch: DeepSeek V4.1 Flash](model-watch-deepseek-v4-1-flash-2026-09-14.md) —
   a new open-weight architecture family, MIT-licensed, with a 1M-token context window.
+- [Model Watch: Mistral 5 Nano & Flash](model-watch-mistral-5-nano-flash-2026-12-21.md) —
+  two open-weight previews that beat Mistral's own flagship, with a reported revenue-gated license.
+- [Model Watch: Meta Muse Glimmer 1.5](model-watch-meta-muse-glimmer-1-5-2026-12-21.md) —
+  Meta's first real open-weights release since Llama stalled, sized to run on one consumer GPU.
 - [DeepSeek V4.1 Flash vs. the other open-weight giants of 2026](deepseek-v4-1-flash-vs-open-weight-rivals-2026.md) —
   head-to-head against Kimi K3, GLM-5.3-Flash, Qwen3.8-Max, and DeepSeek's own V4 Pro.
 - [How 2026's open-weight models actually work](how-2026-open-weight-models-actually-work.md) —
