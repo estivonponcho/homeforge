@@ -15,6 +15,8 @@ Where a guide recommends a tool or book, it links to the relevant
   not one-off "magic prompts."
 - [Model-watch write-up template](model-watch-template.md) — a repeatable format
   for covering each new model release.
+- [Model Watch: Claude Opus 5.6 & Sonnet 5.6](model-watch-claude-opus-sonnet-5-6-2026-12-21.md) —
+  same prices and context window as 5.5, real agentic-coding gains on Anthropic's own benchmarks, plus a 3D-printable artifact type.
 - [Model Watch: DeepSeek V4.1 Flash](model-watch-deepseek-v4-1-flash-2026-09-14.md) —
   a new open-weight architecture family, MIT-licensed, with a 1M-token context window.
 - [DeepSeek V4.1 Flash vs. the other open-weight giants of 2026](deepseek-v4-1-flash-vs-open-weight-rivals-2026.md) —
