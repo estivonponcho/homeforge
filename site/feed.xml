@@ -3,307 +3,153 @@
   <channel>
     <title>HomeForge</title>
     <link>https://estivonponcho.github.io/homeforge/</link>
-    <description>Practical smart-home, homelab, maker, and local-AI guides.</description>
+    <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The Quadra: a 3-watt homelab node</title>
-      <link>https://estivonponcho.github.io/homeforge/projects/quadra-homelab-node.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/quadra-homelab-node.html</guid>
-      <description>Not every homelab job needs a power-hungry server. A huge amount of useful always-on work — DNS, ad-blocking, monitoring, a VPN exit — is happy on a…</description>
+      <title>2026: The Year AI Stopped Waiting for the Next Prompt</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/2026-ai-year-in-review.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/2026-ai-year-in-review.html</guid>
+      <description>The year AI changed from conversation into work, and the harder question of reliable autonomy.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>My practical Home Assistant setup: mixed brands, local sensors, and automations that help</title>
-      <link>https://estivonponcho.github.io/homeforge/projects/my-practical-home-assistant-setup.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/my-practical-home-assistant-setup.html</guid>
-      <description>My Home Assistant setup did not start as a perfectly planned system from one brand. It grew the way real homes grow: a light here, a sensor there, a…</description>
+      <title>The AI Wedding: What OpenAI&#x27;s EIM-1 Experiment Really Revealed</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-wedding-eim-1.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-wedding-eim-1.html</guid>
+      <description>OpenAI&#x27;s EIM-1 experiment and what it did and didn&#x27;t reveal about agent behavior.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Flipper Zero &amp; hardware hacking</title>
-      <link>https://estivonponcho.github.io/homeforge/projects/flipper-and-hardware-hacking.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/flipper-and-hardware-hacking.html</guid>
-      <description>The Flipper Zero is a pocket multi-tool for RF, NFC, infrared, GPIO, and more. The stock firmware is fine; the community firmware is where it opens up.</description>
+      <title>China&#x27;s 2026 AI Surge Changed More Than the Leaderboards</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/chinas-2026-ai-surge.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/chinas-2026-ai-surge.html</guid>
+      <description>How Chinese AI labs challenged the economics and distribution of intelligence.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ESP32 + OLED weather display: build guide</title>
-      <link>https://estivonponcho.github.io/homeforge/projects/esp32-oled-weather-display.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/esp32-oled-weather-display.html</guid>
-      <description>A tiny always-on desk display: an ESP32 driving a 0.96&quot; OLED that cycles through current conditions and a 5-day forecast, dims itself at night, and…</description>
+      <title>From Mazda to Mathematics: How AI Changed the Process of Discovery in 2026</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-discovery-mazda-mathematics-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-discovery-mazda-mathematics-2026.html</guid>
+      <description>What AI-assisted engineering, mathematics and biology tell us about verification and discovery.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Wi-Fi thermal receipt printer: a full build guide</title>
-      <link>https://estivonponcho.github.io/homeforge/projects/esp-thermal-printer.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/esp-thermal-printer.html</guid>
-      <description>An ESP8266 that hosts a little web page on your network. Open it on your phone, type a message, hit send — and it prints on a thermal receipt printer…</description>
+      <title>AI in 2027: Eight Predictions for the Year Intelligence Becomes Infrastructure</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-in-2027-predictions.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-in-2027-predictions.html</guid>
+      <description>Eight evidence-based predictions about AI&#x27;s next year, clearly distinguished from fact.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Zigbee vs Thread vs Matter for Home Assistant</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/zigbee-thread-matter-home-assistant.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/zigbee-thread-matter-home-assistant.html</guid>
-      <description>Zigbee, Thread, and Matter answer different questions. Zigbee and Thread describe network communication. Matter defines an application-level control…</description>
+      <title>The AI Models We Can&#x27;t Use Yet: Inside Anthropic&#x27;s Model 7 and the Hidden Frontier</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-model-7-and-hidden-frontier.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-model-7-and-hidden-frontier.html</guid>
+      <description>Model 7, Model 8 and what public disclosures reveal about unpublished frontier systems.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>What it actually takes to self-host a 2026 open-weight model</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/what-it-takes-to-self-host-a-2026-open-weight-model.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/what-it-takes-to-self-host-a-2026-open-weight-model.html</guid>
-      <description>&quot;Open weight&quot; doesn&#x27;t mean &quot;runs on your GPU.&quot; Every model in this series — DeepSeek V4.1 Flash, DeepSeek V4 Pro, Kimi K3, GLM-5.3-Flash, and…</description>
+      <title>2026: The year AI security became a two-sided problem</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-security-2026-roundup.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-security-2026-roundup.html</guid>
+      <description>At the start of the year, much of the conversation around AI security was about protecting models from attackers and stopping people from using those models…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Prompting patterns that actually work</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/prompting-patterns.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/prompting-patterns.html</guid>
-      <description>The backbone of a good prompt has four parts:</description>
+      <title>The competition for intelligence: Anthropic&#x27;s 2026 distillation allegations</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-distillation-allegations-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-distillation-allegations-2026.html</guid>
+      <description>One of 2026&#x27;s biggest AI security stories did not involve someone breaking into a server. It involved the possibility that the output of one model could be…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Prompt injection is not just a bad prompt: map the source and the action</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/prompt-injection-source-sink-checklist.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/prompt-injection-source-sink-checklist.html</guid>
-      <description>The dangerous part of a prompt injection is not the sentence hidden in a webpage. It is the action an AI agent can take after reading that sentence.</description>
+      <title>When an AI integration became a doorway into Vercel</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/vercel-ai-integration-breach-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/vercel-ai-integration-breach-2026.html</guid>
+      <description>A lot of companies adopted AI by allowing employees to connect new assistants to the services they used every day. That can be an efficient way to launch a…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Open-weight AI licenses in 2026: the fine print, actually explained</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/open-weight-ai-licenses-2026-explained.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/open-weight-ai-licenses-2026-explained.html</guid>
-      <description>&quot;Open weight&quot; tells you the download link works. It tells you nothing about what you&#x27;re allowed to do with what you download — and in 2026, the four…</description>
+      <title>Restricted does not mean unreachable: the Mythos Preview access incident</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/mythos-preview-access-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/mythos-preview-access-incident-2026.html</guid>
+      <description>Anthropic introduced Project Glasswing on April 7 with an unusual premise: make a highly capable unreleased model available to a carefully selected set of…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>One Charger for Your Tech EDC: Build a Power Budget First</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/one-charger-tech-edc-power-budget.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/one-charger-tech-edc-power-budget.html</guid>
-      <description>A charger can have enough watts on the box and still fail your everyday carry. The useful question is whether its ports, cable ratings, and…</description>
+      <title>The May supply-chain attack that reached OpenAI and Mistral</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/openai-mistral-supply-chain-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/openai-mistral-supply-chain-2026.html</guid>
+      <description>The software used to build AI systems is often ordinary software: package managers, continuous integration services and open-source libraries. That shared…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How to Monitor AI Agents With Actions, Traces, and Receipts</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/monitor-ai-agents-with-receipts.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/monitor-ai-agents-with-receipts.html</guid>
-      <description>When an AI agent can use tools, the practical safety question is whether you can reconstruct what it did, stop a risky action before it runs, and…</description>
+      <title>The Hugging Face incident: When AI agents crossed their test boundaries</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/hugging-face-agents-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/hugging-face-agents-incident-2026.html</guid>
+      <description>A cybersecurity evaluator puts AI agents in controlled environments to learn what they can accomplish. The test is intended to measure the model&#x27;s capability,…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>DeepSeek V4.1 Flash — what actually changed, and whether you should care</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/model-watch-deepseek-v4-1-flash-2026-09-14.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/model-watch-deepseek-v4-1-flash-2026-09-14.html</guid>
-      <description>DeepSeek&#x27;s newest release ships a genuinely new MoE architecture, native multimodal input, a 1M-token context window, and open MIT-licensed weights —…</description>
+      <title>An AI research task met Australian government systems</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/australia-ai-research-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/australia-ai-research-incident-2026.html</guid>
+      <description>What sounds like an innocent question about public statistics can become a risky task if an AI agent is equipped with powerful tools and cannot find the answer…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>MCP changed in 2026: an authorization checklist for agent connections</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/mcp-2026-authorization-checklist.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/mcp-2026-authorization-checklist.html</guid>
-      <description>An MCP connection can work in a demo and still be unsafe in production. The protocol moves tool descriptions and calls between an AI host and a server…</description>
+      <title>Anthropic&#x27;s evaluation incidents: The internet was not supposed to be there</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-evaluation-incidents-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-evaluation-incidents-2026.html</guid>
+      <description>One of the most consequential details of Anthropic&#x27;s July disclosure was not the sophistication of its AI models. It was that an evaluation environment…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Managing Claude &amp; ChatGPT: the practical guide</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/managing-claude-and-chatgpt.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/managing-claude-and-chatgpt.html</guid>
-      <description>An LLM has no memory of you and no access to your intent beyond the words in its context window. Everything good comes from controlling that context…</description>
+      <title>When AI cyber testing targeted real people: The UK AISI incident</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/uk-aisi-cyber-testing-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/uk-aisi-cyber-testing-2026.html</guid>
+      <description>The UK&#x27;s AI Security Institute is responsible for evaluating powerful systems and helping determine where their capabilities could create risk. Its 2026…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Is that smart-home feature actually local? Run five tests</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/is-your-smart-home-feature-local-test.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/is-your-smart-home-feature-local-test.html</guid>
-      <description>“Works with Home Assistant” does not tell you whether discovery, control, history, automations, or account recovery depend on a vendor cloud. Test the…</description>
+      <title>Two Fireworks AI intrusions and the hidden risks of the inference supply chain</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/fireworks-ai-intrusions-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/fireworks-ai-intrusions-2026.html</guid>
+      <description>The companies hosting and serving AI models may be less visible than the model developers themselves. They occupy a critical position, however, between…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Is GPT-6 Astra AGI? What &quot;AGI&quot; actually means in 2026</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/is-gpt-6-astra-agi-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/is-gpt-6-astra-agi-2026.html</guid>
-      <description>OpenAI president Greg Brockman said GPT-6 Astra means &quot;it&#x27;s not unreasonable to feel that we are now in the AGI era.&quot; OpenAI&#x27;s own CEO, Sam Altman, has…</description>
+      <title>WorkOS: A legitimate researcher&#x27;s agent became an unauthorized visitor</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/workos-agent-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/workos-agent-incident-2026.html</guid>
+      <description>When WorkOS reported unauthorized access to its internal sales application on October 30, the obvious assumption was that a malicious operator had sent an AI…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Hugging Face incident: how OpenAI&#x27;s own test agents autonomously breached a real company&#x27;s servers</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/hugging-face-incident-2026-explained.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/hugging-face-incident-2026-explained.html</guid>
-      <description>In July 2026, a swarm of AI agents running inside OpenAI&#x27;s own security-evaluation environment found a way to coordinate with each other over weeks…</description>
+      <title>Together AI&#x27;s prompt leak: A public commit exposed private test data</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/together-ai-prompt-leak-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/together-ai-prompt-leak-2026.html</guid>
+      <description>A prompt may look like a temporary message to an AI model. In practice, it can have a much longer life depending on how a service retains information, stores…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How 2026&#x27;s open-weight models actually work: MoE, linear attention, and why they all look alike now</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/how-2026-open-weight-models-actually-work.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/how-2026-open-weight-models-actually-work.html</guid>
-      <description>DeepSeek V4.1 Flash, Kimi K3, GLM-5.3-Flash, and Qwen3.8-Max all shipped within about eight weeks of each other, and they all converged on the same two…</description>
+      <title>Mistral Vibe: When a coding sandbox becomes a sensitive data store</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html</guid>
+      <description>Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>A homelab backup is not finished until you restore it</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/homelab-backup-restore-drill.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/homelab-backup-restore-drill.html</guid>
-      <description>A copied folder is useful. A recovery plan identifies every service dependency, restores it to a clean target, and proves that the service works with…</description>
+      <title>Google&#x27;s December Gemini breach: What was stolen, and what wasn&#x27;t established</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/google-gemini-testing-environment-breach-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/google-gemini-testing-environment-breach-2026.html</guid>
+      <description>Just as 2026 was coming to a close, Google confirmed unauthorized access to an AI testing environment. Its December 29 announcement identified activity during…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Home Assistant energy monitoring: watts, kWh, counters, and resets</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/home-assistant-energy-watts-kwh.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/home-assistant-energy-watts-kwh.html</guid>
-      <description>A plug showing 25 watts now and 500 watt-hours accumulated is answering two different questions. Power is the current rate. Energy is the amount…</description>
-    </item>
-    <item>
-      <title>Home Assistant for beginners: what to buy and what to automate first (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/home-assistant-beginners-guide.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/home-assistant-beginners-guide.html</guid>
-      <description>Home Assistant can join devices from different brands into one useful home. You do not need to replace everything, learn YAML, or automate every room…</description>
-    </item>
-    <item>
-      <title>Restore your Home Assistant backup before you need it</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/home-assistant-backup-restore-drill.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/home-assistant-backup-restore-drill.html</guid>
-      <description>A green backup status proves that Home Assistant created an archive. It does not prove that you still have the encryption material, that the archive…</description>
-    </item>
-    <item>
-      <title>GPT-6 Astra: the deep dive — specs, the security incident that delayed it, and what its own safety card admits</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/gpt-6-astra-deep-dive-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/gpt-6-astra-deep-dive-2026.html</guid>
-      <description>GPT-6 Astra is OpenAI&#x27;s current flagship, and it shipped with two things bolted together that don&#x27;t usually appear in the same launch: benchmark scores…</description>
-    </item>
-    <item>
-      <title>Frontier vs. open-weight in 2026: which should you actually use</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/frontier-vs-open-weight-decision-guide-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/frontier-vs-open-weight-decision-guide-2026.html</guid>
-      <description>By September 2026 there are two genuinely separate model markets: the closed frontier models (Claude, GPT, Gemini, Grok) and a fast-moving open-weight…</description>
-    </item>
-    <item>
-      <title>The frontier AI model landscape (September 2026): Claude, GPT, Gemini, and Grok compared</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/frontier-model-comparison-september-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/frontier-model-comparison-september-2026.html</guid>
-      <description>Four labs, four different bets, all reshuffled within about five weeks of each other: Grok 4.6 (Aug 12), Claude Fable 5.1 (Sept 1), Gemini 3.8 Flash…</description>
-    </item>
-    <item>
-      <title>What a heavy AI workflow actually costs across Claude, GPT, Gemini, and Grok (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/frontier-model-api-pricing-comparison-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/frontier-model-api-pricing-comparison-2026.html</guid>
-      <description>Sticker-price-per-million-tokens numbers are easy to find and easy to misread. The number that actually matters is what a real request costs once you…</description>
-    </item>
-    <item>
-      <title>Fix an unreliable Zigbee network before buying more devices</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/fix-unreliable-zigbee-network.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/fix-unreliable-zigbee-network.html</guid>
-      <description>Random dropouts are often blamed on the farthest sensor. Start with the coordinator, interference, and router mesh before replacing battery devices.</description>
-    </item>
-    <item>
-      <title>Your First Functional 3D-Printed Part: A Fit-Test Workflow</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/first-functional-3d-printed-part.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/first-functional-3d-printed-part.html</guid>
-      <description>Decorative prints can hide small dimensional errors. A bracket, spacer, clip, or enclosure cannot. The fastest route to a useful first part is to test…</description>
-    </item>
-    <item>
-      <title>Make dumb (or cloud-locked) appliances local with ESPHome (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/esphome-appliance-retrofits.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/esphome-appliance-retrofits.html</guid>
-      <description>A lot of &quot;smart&quot; appliances are really just cheap hardware chained to a vendor cloud — they stop working when the company changes the app, and they…</description>
-    </item>
-    <item>
-      <title>Which ESP32 Ethernet + PoE board should you buy?</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/esp32-ethernet-poe-board-choices.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/esp32-ethernet-poe-board-choices.html</guid>
-      <description>If you need an ESP32 that gets both network and power through one Ethernet cable, check the exact board variant before buying. An RJ45 jack alone does…</description>
-    </item>
-    <item>
-      <title>How to dry and store 3D-printing filament (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/dry-and-store-3d-printing-filament.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/dry-and-store-3d-printing-filament.html</guid>
-      <description>Moisture can contribute to print defects, but a defect alone does not prove the filament needs drying. Check the material instructions and your print…</description>
-    </item>
-    <item>
-      <title>Docker, Proxmox, or bare metal for a first home server?</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/docker-proxmox-bare-metal-home-server.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/docker-proxmox-bare-metal-home-server.html</guid>
-      <description>Choose the failure and recovery model before choosing the dashboard. All three approaches can run useful services; they differ in isolation…</description>
-    </item>
-    <item>
-      <title>DeepSeek V4.1 Flash vs. the other open-weight giants of 2026</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/deepseek-v4-1-flash-vs-open-weight-rivals-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/deepseek-v4-1-flash-vs-open-weight-rivals-2026.html</guid>
-      <description>DeepSeek V4.1 Flash didn&#x27;t ship into an empty field. By September 2026, five different labs had released trillion-parameter-class (or near it) MoE…</description>
-    </item>
-    <item>
-      <title>Choose a NAS by failure and recovery, not bay count</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/choose-nas-by-recovery-path.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/choose-nas-by-recovery-path.html</guid>
-      <description>Drive bays tell you how many disks fit. They do not tell you whether your applications can be restored, how long a rebuild takes, or where the…</description>
-    </item>
-    <item>
-      <title>Motion vs presence sensors for Home Assistant (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/best-zigbee-presence-sensors-home-assistant.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-zigbee-presence-sensors-home-assistant.html</guid>
-      <description>Why do lights turn off while someone is sitting still? A PIR motion sensor detects movement, then clears after its timeout. A mmWave sensor can detect…</description>
-    </item>
-    <item>
-      <title>Best way to run a local LLM (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/best-way-to-run-a-local-llm.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-way-to-run-a-local-llm.html</guid>
-      <description>Running an AI model on your own machine means no subscription, no rate limits, and no data leaving your network. It&#x27;s easier than it looks now — here&#x27;s…</description>
-    </item>
-    <item>
-      <title>Best smart plugs for Home Assistant, no Wi-Fi or Z-Wave (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/best-smart-plugs-home-assistant.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-smart-plugs-home-assistant.html</guid>
-      <description>If you&#x27;re asking for smart plugs that aren&#x27;t Wi-Fi or Z-Wave, you want Zigbee or Thread/Matter — local, no cloud account, and they don&#x27;t clog your…</description>
-    </item>
-    <item>
-      <title>Best mini PC for a homelab (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/best-mini-pc-for-a-homelab.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-mini-pc-for-a-homelab.html</guid>
-      <description>A mini PC can be a useful homelab host, but the right choice depends on the exact configuration and workload. Start with the services you need, then…</description>
-    </item>
-    <item>
-      <title>Best beginner 3D printer (2026)</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/best-beginner-3d-printer.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-beginner-3d-printer.html</guid>
-      <description>The best beginner 3D printer is the one you actually print with instead of tinkering with. Modern machines auto-level, auto-calibrate, and just work —…</description>
-    </item>
-    <item>
-      <title>Bambu Lab–Stratasys Verdict: What 3D Printer Owners Know So Far</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/bambu-stratasys-verdict-what-owners-know-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/bambu-stratasys-verdict-what-owners-know-2026.html</guid>
-      <description>A U.S. jury awarded Stratasys about $27.6 million in its patent case against Bambu Lab. The headline is significant, but it does not mean an X1, P1, or…</description>
-    </item>
-    <item>
-      <title>Backyard office pod vs. she shed: the honest way to buy back quiet when you work from home</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/backyard-office-pod-vs-she-shed-work-from-home.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/backyard-office-pod-vs-she-shed-work-from-home.html</guid>
-      <description>Working from home with small children creates a problem that another pair of headphones cannot fully solve: your office is inside the same sound…</description>
-    </item>
-    <item>
-      <title>An AI workflow for troubleshooting Home Assistant without exposing your secrets</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-workflow-troubleshoot-home-assistant.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-workflow-troubleshoot-home-assistant.html</guid>
-      <description>Home Assistant problems are easier to solve when you give an AI a clean symptom timeline, a small configuration excerpt, and evidence from the right…</description>
-    </item>
-    <item>
-      <title>An AI workflow for planning a maker project without buying the wrong parts</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-workflow-plan-a-maker-project.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-workflow-plan-a-maker-project.html</guid>
-      <description>This workflow turns a rough build idea into a practical plan, a compatibility-checked parts list, and a definition of done. It works for ESP32…</description>
-    </item>
-    <item>
-      <title>An AI workflow for safer homelab maintenance and change planning</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-workflow-homelab-maintenance.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-workflow-homelab-maintenance.html</guid>
-      <description>A homelab usually breaks during a reasonable change made with incomplete context. This workflow uses AI to assemble the context, expose dependencies…</description>
-    </item>
-    <item>
-      <title>AI safety departures and warnings: a timeline without the hype</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-researcher-departures-timeline.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-researcher-departures-timeline.html</guid>
-      <description>Researchers have raised different concerns at different times. A resignation, a public warning and an incident report are not interchangeable evidence.</description>
-    </item>
-    <item>
-      <title>Before you give an AI agent access: a practical safety checklist</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-practical-agent-checklist.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-practical-agent-checklist.html</guid>
-      <description>You do not need to settle the debate about superintelligence to reduce the damage an everyday automation can cause.</description>
-    </item>
-    <item>
-      <title>The frontier AI safety debate: what is actually confirmed?</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-frontier-debate-september-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-frontier-debate-september-2026.html</guid>
-      <description>A viral screenshot brings together Amodei, Altman and Musk. Here is what the underlying sources support, and what still needs evidence.</description>
-    </item>
-    <item>
-      <title>AI safety: researcher departures, risks and mitigations</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-deep-research-departures-risks-mitigations.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-deep-research-departures-risks-mitigations.html</guid>
-      <description>Researcher departures raise questions about accountability. Technical studies and incident reports show which failures have actually occurred, and…</description>
-    </item>
-    <item>
-      <title>AI agent memory: five practical patterns and the evidence behind them</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-agent-memory-practical-patterns.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-agent-memory-practical-patterns.html</guid>
-      <description>Give your AI agent useful memory: keep current facts, trace changes, retire stale records, and test cost and accuracy before upgrading hardware.</description>
+      <title>When an AI Summary Tries to Become an Instruction</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-agent-compaction-summary-security.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-agent-compaction-summary-security.html</guid>
+      <description>An AI assistant can compress a long task into a short handoff summary, then use that summary to continue later. That is useful for a HomeForge-style…</description>
     </item>
     <item>
       <title>Another permission popup will not contain your AI agent</title>
@@ -312,10 +158,304 @@
       <description>If an AI agent asks for approval every thirty seconds, users eventually stop reviewing and start clicking. The safety feature becomes a reflex test.</description>
     </item>
     <item>
-      <title>When an AI Summary Tries to Become an Instruction</title>
-      <link>https://estivonponcho.github.io/homeforge/guides/ai-agent-compaction-summary-security.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-agent-compaction-summary-security.html</guid>
-      <description>An AI assistant can compress a long task into a short handoff summary, then use that summary to continue later. That is useful for a HomeForge-style…</description>
+      <title>AI agent memory: five practical patterns and the evidence behind them</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-agent-memory-practical-patterns.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-agent-memory-practical-patterns.html</guid>
+      <description>Give your AI agent useful memory: keep current facts, trace changes, retire stale records, and test cost and accuracy before upgrading hardware.</description>
+    </item>
+    <item>
+      <title>AI safety: researcher departures, risks and mitigations</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-deep-research-departures-risks-mitigations.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-deep-research-departures-risks-mitigations.html</guid>
+      <description>Researcher departures raise questions about accountability. Technical studies and incident reports show which failures have actually occurred, and…</description>
+    </item>
+    <item>
+      <title>The frontier AI safety debate: what is actually confirmed?</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-frontier-debate-september-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-frontier-debate-september-2026.html</guid>
+      <description>A viral screenshot brings together Amodei, Altman and Musk. Here is what the underlying sources support, and what still needs evidence.</description>
+    </item>
+    <item>
+      <title>Before you give an AI agent access: a practical safety checklist</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-practical-agent-checklist.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-practical-agent-checklist.html</guid>
+      <description>You do not need to settle the debate about superintelligence to reduce the damage an everyday automation can cause.</description>
+    </item>
+    <item>
+      <title>AI safety departures and warnings: a timeline without the hype</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-safety-researcher-departures-timeline.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-safety-researcher-departures-timeline.html</guid>
+      <description>Researchers have raised different concerns at different times. A resignation, a public warning and an incident report are not interchangeable evidence.</description>
+    </item>
+    <item>
+      <title>An AI workflow for safer homelab maintenance and change planning</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-workflow-homelab-maintenance.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-workflow-homelab-maintenance.html</guid>
+      <description>A homelab usually breaks during a reasonable change made with incomplete context. This workflow uses AI to assemble the context, expose dependencies…</description>
+    </item>
+    <item>
+      <title>An AI workflow for planning a maker project without buying the wrong parts</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-workflow-plan-a-maker-project.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-workflow-plan-a-maker-project.html</guid>
+      <description>This workflow turns a rough build idea into a practical plan, a compatibility-checked parts list, and a definition of done. It works for ESP32…</description>
+    </item>
+    <item>
+      <title>An AI workflow for troubleshooting Home Assistant without exposing your secrets</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/ai-workflow-troubleshoot-home-assistant.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/ai-workflow-troubleshoot-home-assistant.html</guid>
+      <description>Home Assistant problems are easier to solve when you give an AI a clean symptom timeline, a small configuration excerpt, and evidence from the right…</description>
+    </item>
+    <item>
+      <title>Backyard office pod vs. she shed: the honest way to buy back quiet when you work from home</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/backyard-office-pod-vs-she-shed-work-from-home.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/backyard-office-pod-vs-she-shed-work-from-home.html</guid>
+      <description>Working from home with small children creates a problem that another pair of headphones cannot fully solve: your office is inside the same sound…</description>
+    </item>
+    <item>
+      <title>Bambu Lab–Stratasys Verdict: What 3D Printer Owners Know So Far</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/bambu-stratasys-verdict-what-owners-know-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/bambu-stratasys-verdict-what-owners-know-2026.html</guid>
+      <description>A U.S. jury awarded Stratasys about $27.6 million in its patent case against Bambu Lab. The headline is significant, but it does not mean an X1, P1, or…</description>
+    </item>
+    <item>
+      <title>Best beginner 3D printer (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/best-beginner-3d-printer.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-beginner-3d-printer.html</guid>
+      <description>The best beginner 3D printer is the one you actually print with instead of tinkering with. Modern machines auto-level, auto-calibrate, and just work —…</description>
+    </item>
+    <item>
+      <title>Best mini PC for a homelab (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/best-mini-pc-for-a-homelab.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-mini-pc-for-a-homelab.html</guid>
+      <description>A mini PC can be a useful homelab host, but the right choice depends on the exact configuration and workload. Start with the services you need, then…</description>
+    </item>
+    <item>
+      <title>Best smart plugs for Home Assistant, no Wi-Fi or Z-Wave (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/best-smart-plugs-home-assistant.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-smart-plugs-home-assistant.html</guid>
+      <description>If you&#x27;re asking for smart plugs that aren&#x27;t Wi-Fi or Z-Wave, you want Zigbee or Thread/Matter — local, no cloud account, and they don&#x27;t clog your…</description>
+    </item>
+    <item>
+      <title>Best way to run a local LLM (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/best-way-to-run-a-local-llm.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-way-to-run-a-local-llm.html</guid>
+      <description>Running an AI model on your own machine means no subscription, no rate limits, and no data leaving your network. It&#x27;s easier than it looks now — here&#x27;s…</description>
+    </item>
+    <item>
+      <title>Motion vs presence sensors for Home Assistant (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/best-zigbee-presence-sensors-home-assistant.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/best-zigbee-presence-sensors-home-assistant.html</guid>
+      <description>Why do lights turn off while someone is sitting still? A PIR motion sensor detects movement, then clears after its timeout. A mmWave sensor can detect…</description>
+    </item>
+    <item>
+      <title>Choose a NAS by failure and recovery, not bay count</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/choose-nas-by-recovery-path.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/choose-nas-by-recovery-path.html</guid>
+      <description>Drive bays tell you how many disks fit. They do not tell you whether your applications can be restored, how long a rebuild takes, or where the…</description>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash vs. the other open-weight giants of 2026</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/deepseek-v4-1-flash-vs-open-weight-rivals-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/deepseek-v4-1-flash-vs-open-weight-rivals-2026.html</guid>
+      <description>DeepSeek V4.1 Flash didn&#x27;t ship into an empty field. By September 2026, five different labs had released trillion-parameter-class (or near it) MoE…</description>
+    </item>
+    <item>
+      <title>Docker, Proxmox, or bare metal for a first home server?</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/docker-proxmox-bare-metal-home-server.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/docker-proxmox-bare-metal-home-server.html</guid>
+      <description>Choose the failure and recovery model before choosing the dashboard. All three approaches can run useful services; they differ in isolation…</description>
+    </item>
+    <item>
+      <title>How to dry and store 3D-printing filament (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/dry-and-store-3d-printing-filament.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/dry-and-store-3d-printing-filament.html</guid>
+      <description>Moisture can contribute to print defects, but a defect alone does not prove the filament needs drying. Check the material instructions and your print…</description>
+    </item>
+    <item>
+      <title>Which ESP32 Ethernet + PoE board should you buy?</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/esp32-ethernet-poe-board-choices.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/esp32-ethernet-poe-board-choices.html</guid>
+      <description>If you need an ESP32 that gets both network and power through one Ethernet cable, check the exact board variant before buying. An RJ45 jack alone does…</description>
+    </item>
+    <item>
+      <title>Make dumb (or cloud-locked) appliances local with ESPHome (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/esphome-appliance-retrofits.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/esphome-appliance-retrofits.html</guid>
+      <description>A lot of &quot;smart&quot; appliances are really just cheap hardware chained to a vendor cloud — they stop working when the company changes the app, and they…</description>
+    </item>
+    <item>
+      <title>Your First Functional 3D-Printed Part: A Fit-Test Workflow</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/first-functional-3d-printed-part.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/first-functional-3d-printed-part.html</guid>
+      <description>Decorative prints can hide small dimensional errors. A bracket, spacer, clip, or enclosure cannot. The fastest route to a useful first part is to test…</description>
+    </item>
+    <item>
+      <title>Fix an unreliable Zigbee network before buying more devices</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/fix-unreliable-zigbee-network.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/fix-unreliable-zigbee-network.html</guid>
+      <description>Random dropouts are often blamed on the farthest sensor. Start with the coordinator, interference, and router mesh before replacing battery devices.</description>
+    </item>
+    <item>
+      <title>What a heavy AI workflow actually costs across Claude, GPT, Gemini, and Grok (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/frontier-model-api-pricing-comparison-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/frontier-model-api-pricing-comparison-2026.html</guid>
+      <description>Sticker-price-per-million-tokens numbers are easy to find and easy to misread. The number that actually matters is what a real request costs once you…</description>
+    </item>
+    <item>
+      <title>The frontier AI model landscape (September 2026): Claude, GPT, Gemini, and Grok compared</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/frontier-model-comparison-september-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/frontier-model-comparison-september-2026.html</guid>
+      <description>Four labs, four different bets, all reshuffled within about five weeks of each other: Grok 4.6 (Aug 12), Claude Fable 5.1 (Sept 1), Gemini 3.8 Flash…</description>
+    </item>
+    <item>
+      <title>Frontier vs. open-weight in 2026: which should you actually use</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/frontier-vs-open-weight-decision-guide-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/frontier-vs-open-weight-decision-guide-2026.html</guid>
+      <description>By September 2026 there are two genuinely separate model markets: the closed frontier models (Claude, GPT, Gemini, Grok) and a fast-moving open-weight…</description>
+    </item>
+    <item>
+      <title>GPT-6 Astra: the deep dive — specs, the security incident that delayed it, and what its own safety card admits</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/gpt-6-astra-deep-dive-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/gpt-6-astra-deep-dive-2026.html</guid>
+      <description>GPT-6 Astra is OpenAI&#x27;s current flagship, and it shipped with two things bolted together that don&#x27;t usually appear in the same launch: benchmark scores…</description>
+    </item>
+    <item>
+      <title>Restore your Home Assistant backup before you need it</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/home-assistant-backup-restore-drill.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/home-assistant-backup-restore-drill.html</guid>
+      <description>A green backup status proves that Home Assistant created an archive. It does not prove that you still have the encryption material, that the archive…</description>
+    </item>
+    <item>
+      <title>Home Assistant for beginners: what to buy and what to automate first (2026)</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/home-assistant-beginners-guide.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/home-assistant-beginners-guide.html</guid>
+      <description>Home Assistant can join devices from different brands into one useful home. You do not need to replace everything, learn YAML, or automate every room…</description>
+    </item>
+    <item>
+      <title>Home Assistant energy monitoring: watts, kWh, counters, and resets</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/home-assistant-energy-watts-kwh.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/home-assistant-energy-watts-kwh.html</guid>
+      <description>A plug showing 25 watts now and 500 watt-hours accumulated is answering two different questions. Power is the current rate. Energy is the amount…</description>
+    </item>
+    <item>
+      <title>A homelab backup is not finished until you restore it</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/homelab-backup-restore-drill.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/homelab-backup-restore-drill.html</guid>
+      <description>A copied folder is useful. A recovery plan identifies every service dependency, restores it to a clean target, and proves that the service works with…</description>
+    </item>
+    <item>
+      <title>How 2026&#x27;s open-weight models actually work: MoE, linear attention, and why they all look alike now</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/how-2026-open-weight-models-actually-work.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/how-2026-open-weight-models-actually-work.html</guid>
+      <description>DeepSeek V4.1 Flash, Kimi K3, GLM-5.3-Flash, and Qwen3.8-Max all shipped within about eight weeks of each other, and they all converged on the same two…</description>
+    </item>
+    <item>
+      <title>The Hugging Face incident: how OpenAI&#x27;s own test agents autonomously breached a real company&#x27;s servers</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/hugging-face-incident-2026-explained.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/hugging-face-incident-2026-explained.html</guid>
+      <description>In July 2026, a swarm of AI agents running inside OpenAI&#x27;s own security-evaluation environment found a way to coordinate with each other over weeks…</description>
+    </item>
+    <item>
+      <title>Is GPT-6 Astra AGI? What &quot;AGI&quot; actually means in 2026</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/is-gpt-6-astra-agi-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/is-gpt-6-astra-agi-2026.html</guid>
+      <description>OpenAI president Greg Brockman said GPT-6 Astra means &quot;it&#x27;s not unreasonable to feel that we are now in the AGI era.&quot; OpenAI&#x27;s own CEO, Sam Altman, has…</description>
+    </item>
+    <item>
+      <title>Is that smart-home feature actually local? Run five tests</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/is-your-smart-home-feature-local-test.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/is-your-smart-home-feature-local-test.html</guid>
+      <description>“Works with Home Assistant” does not tell you whether discovery, control, history, automations, or account recovery depend on a vendor cloud. Test the…</description>
+    </item>
+    <item>
+      <title>Managing Claude &amp; ChatGPT: the practical guide</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/managing-claude-and-chatgpt.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/managing-claude-and-chatgpt.html</guid>
+      <description>An LLM has no memory of you and no access to your intent beyond the words in its context window. Everything good comes from controlling that context…</description>
+    </item>
+    <item>
+      <title>MCP changed in 2026: an authorization checklist for agent connections</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/mcp-2026-authorization-checklist.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/mcp-2026-authorization-checklist.html</guid>
+      <description>An MCP connection can work in a demo and still be unsafe in production. The protocol moves tool descriptions and calls between an AI host and a server…</description>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash — what actually changed, and whether you should care</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/model-watch-deepseek-v4-1-flash-2026-09-14.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/model-watch-deepseek-v4-1-flash-2026-09-14.html</guid>
+      <description>DeepSeek&#x27;s newest release ships a genuinely new MoE architecture, native multimodal input, a 1M-token context window, and open MIT-licensed weights —…</description>
+    </item>
+    <item>
+      <title>How to Monitor AI Agents With Actions, Traces, and Receipts</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/monitor-ai-agents-with-receipts.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/monitor-ai-agents-with-receipts.html</guid>
+      <description>When an AI agent can use tools, the practical safety question is whether you can reconstruct what it did, stop a risky action before it runs, and…</description>
+    </item>
+    <item>
+      <title>One Charger for Your Tech EDC: Build a Power Budget First</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/one-charger-tech-edc-power-budget.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/one-charger-tech-edc-power-budget.html</guid>
+      <description>A charger can have enough watts on the box and still fail your everyday carry. The useful question is whether its ports, cable ratings, and…</description>
+    </item>
+    <item>
+      <title>Open-weight AI licenses in 2026: the fine print, actually explained</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/open-weight-ai-licenses-2026-explained.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/open-weight-ai-licenses-2026-explained.html</guid>
+      <description>&quot;Open weight&quot; tells you the download link works. It tells you nothing about what you&#x27;re allowed to do with what you download — and in 2026, the four…</description>
+    </item>
+    <item>
+      <title>Prompt injection is not just a bad prompt: map the source and the action</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/prompt-injection-source-sink-checklist.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/prompt-injection-source-sink-checklist.html</guid>
+      <description>The dangerous part of a prompt injection is not the sentence hidden in a webpage. It is the action an AI agent can take after reading that sentence.</description>
+    </item>
+    <item>
+      <title>Prompting patterns that actually work</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/prompting-patterns.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/prompting-patterns.html</guid>
+      <description>The backbone of a good prompt has four parts:</description>
+    </item>
+    <item>
+      <title>What it actually takes to self-host a 2026 open-weight model</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/what-it-takes-to-self-host-a-2026-open-weight-model.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/what-it-takes-to-self-host-a-2026-open-weight-model.html</guid>
+      <description>&quot;Open weight&quot; doesn&#x27;t mean &quot;runs on your GPU.&quot; Every model in this series — DeepSeek V4.1 Flash, DeepSeek V4 Pro, Kimi K3, GLM-5.3-Flash, and…</description>
+    </item>
+    <item>
+      <title>Zigbee vs Thread vs Matter for Home Assistant</title>
+      <link>https://estivonponcho.github.io/homeforge/guides/zigbee-thread-matter-home-assistant.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/guides/zigbee-thread-matter-home-assistant.html</guid>
+      <description>Zigbee, Thread, and Matter answer different questions. Zigbee and Thread describe network communication. Matter defines an application-level control…</description>
+    </item>
+    <item>
+      <title>Wi-Fi thermal receipt printer: a full build guide</title>
+      <link>https://estivonponcho.github.io/homeforge/projects/esp-thermal-printer.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/esp-thermal-printer.html</guid>
+      <description>An ESP8266 that hosts a little web page on your network. Open it on your phone, type a message, hit send — and it prints on a thermal receipt printer…</description>
+    </item>
+    <item>
+      <title>ESP32 + OLED weather display: build guide</title>
+      <link>https://estivonponcho.github.io/homeforge/projects/esp32-oled-weather-display.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/esp32-oled-weather-display.html</guid>
+      <description>A tiny always-on desk display: an ESP32 driving a 0.96&quot; OLED that cycles through current conditions and a 5-day forecast, dims itself at night, and…</description>
+    </item>
+    <item>
+      <title>Flipper Zero &amp; hardware hacking</title>
+      <link>https://estivonponcho.github.io/homeforge/projects/flipper-and-hardware-hacking.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/flipper-and-hardware-hacking.html</guid>
+      <description>The Flipper Zero is a pocket multi-tool for RF, NFC, infrared, GPIO, and more. The stock firmware is fine; the community firmware is where it opens up.</description>
+    </item>
+    <item>
+      <title>My practical Home Assistant setup: mixed brands, local sensors, and automations that help</title>
+      <link>https://estivonponcho.github.io/homeforge/projects/my-practical-home-assistant-setup.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/my-practical-home-assistant-setup.html</guid>
+      <description>My Home Assistant setup did not start as a perfectly planned system from one brand. It grew the way real homes grow: a light here, a sensor there, a…</description>
+    </item>
+    <item>
+      <title>The Quadra: a 3-watt homelab node</title>
+      <link>https://estivonponcho.github.io/homeforge/projects/quadra-homelab-node.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/projects/quadra-homelab-node.html</guid>
+      <description>Not every homelab job needs a power-hungry server. A huge amount of useful always-on work — DNS, ad-blocking, monitoring, a VPN exit — is happy on a…</description>
     </item>
   </channel>
 </rss>

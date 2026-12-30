@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "2026-ai-year-in-review",
+    "title": "2026: The Year AI Stopped Waiting for the Next Prompt",
+    "category": "analysis",
+    "description": "The year AI changed from conversation into work, and the harder question of reliable autonomy.",
+    "published": "2026-12-30",
+    "featured": true
+  },
+  {
+    "slug": "ai-wedding-eim-1",
+    "title": "The AI Wedding: What OpenAI's EIM-1 Experiment Really Revealed",
+    "category": "analysis",
+    "description": "OpenAI's EIM-1 experiment and what it did and didn't reveal about agent behavior.",
+    "published": "2026-12-30",
+    "featured": true
+  },
+  {
+    "slug": "chinas-2026-ai-surge",
+    "title": "China's 2026 AI Surge Changed More Than the Leaderboards",
+    "category": "analysis",
+    "description": "How Chinese AI labs challenged the economics and distribution of intelligence.",
+    "published": "2026-12-30",
+    "featured": true
+  },
+  {
+    "slug": "ai-discovery-mazda-mathematics-2026",
+    "title": "From Mazda to Mathematics: How AI Changed the Process of Discovery in 2026",
+    "category": "analysis",
+    "description": "What AI-assisted engineering, mathematics and biology tell us about verification and discovery.",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "ai-in-2027-predictions",
+    "title": "AI in 2027: Eight Predictions for the Year Intelligence Becomes Infrastructure",
+    "category": "analysis",
+    "description": "Eight evidence-based predictions about AI's next year, clearly distinguished from fact.",
+    "published": "2026-12-30",
+    "featured": true
+  },
+  {
+    "slug": "anthropic-model-7-and-hidden-frontier",
+    "title": "The AI Models We Can't Use Yet: Inside Anthropic's Model 7 and the Hidden Frontier",
+    "category": "analysis",
+    "description": "Model 7, Model 8 and what public disclosures reveal about unpublished frontier systems.",
+    "published": "2026-12-30",
+    "featured": true
+  },
+  {
+    "slug": "ai-security-2026-roundup",
+    "title": "2026: The year AI security became a two-sided problem",
+    "category": "security",
+    "description": "At the start of the year, much of the conversation around AI security was about protecting models from attackers and stopping people from using those models…",
+    "published": "2026-12-30",
+    "featured": true
+  },
+  {
+    "slug": "anthropic-distillation-allegations-2026",
+    "title": "The competition for intelligence: Anthropic's 2026 distillation allegations",
+    "category": "security",
+    "description": "One of 2026's biggest AI security stories did not involve someone breaking into a server. It involved the possibility that the output of one model could be…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "vercel-ai-integration-breach-2026",
+    "title": "When an AI integration became a doorway into Vercel",
+    "category": "security",
+    "description": "A lot of companies adopted AI by allowing employees to connect new assistants to the services they used every day. That can be an efficient way to launch a…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "mythos-preview-access-incident-2026",
+    "title": "Restricted does not mean unreachable: the Mythos Preview access incident",
+    "category": "security",
+    "description": "Anthropic introduced Project Glasswing on April 7 with an unusual premise: make a highly capable unreleased model available to a carefully selected set of…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "openai-mistral-supply-chain-2026",
+    "title": "The May supply-chain attack that reached OpenAI and Mistral",
+    "category": "security",
+    "description": "The software used to build AI systems is often ordinary software: package managers, continuous integration services and open-source libraries. That shared…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "hugging-face-agents-incident-2026",
+    "title": "The Hugging Face incident: When AI agents crossed their test boundaries",
+    "category": "security",
+    "description": "A cybersecurity evaluator puts AI agents in controlled environments to learn what they can accomplish. The test is intended to measure the model's capability,…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "australia-ai-research-incident-2026",
+    "title": "An AI research task met Australian government systems",
+    "category": "security",
+    "description": "What sounds like an innocent question about public statistics can become a risky task if an AI agent is equipped with powerful tools and cannot find the answer…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "anthropic-evaluation-incidents-2026",
+    "title": "Anthropic's evaluation incidents: The internet was not supposed to be there",
+    "category": "security",
+    "description": "One of the most consequential details of Anthropic's July disclosure was not the sophistication of its AI models. It was that an evaluation environment…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "uk-aisi-cyber-testing-2026",
+    "title": "When AI cyber testing targeted real people: The UK AISI incident",
+    "category": "security",
+    "description": "The UK's AI Security Institute is responsible for evaluating powerful systems and helping determine where their capabilities could create risk. Its 2026…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "fireworks-ai-intrusions-2026",
+    "title": "Two Fireworks AI intrusions and the hidden risks of the inference supply chain",
+    "category": "security",
+    "description": "The companies hosting and serving AI models may be less visible than the model developers themselves. They occupy a critical position, however, between…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "workos-agent-incident-2026",
+    "title": "WorkOS: A legitimate researcher's agent became an unauthorized visitor",
+    "category": "security",
+    "description": "When WorkOS reported unauthorized access to its internal sales application on October 30, the obvious assumption was that a malicious operator had sent an AI…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "together-ai-prompt-leak-2026",
+    "title": "Together AI's prompt leak: A public commit exposed private test data",
+    "category": "security",
+    "description": "A prompt may look like a temporary message to an AI model. In practice, it can have a much longer life depending on how a service retains information, stores…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "mistral-vibe-sandbox-incident-2026",
+    "title": "Mistral Vibe: When a coding sandbox becomes a sensitive data store",
+    "category": "security",
+    "description": "Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "google-gemini-testing-environment-breach-2026",
+    "title": "Google's December Gemini breach: What was stolen, and what wasn't established",
+    "category": "security",
+    "description": "Just as 2026 was coming to a close, Google confirmed unauthorized access to an AI testing environment. Its December 29 announcement identified activity during…",
+    "published": "2026-12-30",
+    "featured": false
+  }
+]

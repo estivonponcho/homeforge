@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistral Vibe: When a coding sandbox becomes a sensitive data store | HomeForge</title>
+<meta name="description" content="Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…">
+<link rel="canonical" href="https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html">
+<link rel="alternate" type="application/rss+xml" title="HomeForge" href="https://estivonponcho.github.io/homeforge/feed.xml">
+<meta property="og:title" content="Mistral Vibe: When a coding sandbox becomes a sensitive data store | HomeForge">
+<meta property="og:description" content="Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…">
+<meta property="og:url" content="https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="HomeForge">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../hf.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Mistral Vibe: When a coding sandbox becomes a sensitive data store", "description": "Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…", "datePublished": "2026-12-30", "author": {"@type": "Organization", "name": "HomeForge Editorial"}, "publisher": {"@type": "Organization", "name": "HomeForge"}, "mainEntityOfPage": "https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html", "articleSection": "Security"}</script>
+<script data-goatcounter="https://homeforge.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="../editorial.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="../index.html"><span>&#9650;</span> HomeForge</a><nav class="nav" id="nav"><a href="../index.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.8 7.5 8 3l5.2 4.5"/><path d="M4.4 6.7v6.5h7.2V6.7"/></svg>Home</a><a href="../news.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 4C6.5 3 4 3 2.5 3.4v9.2C4 12.2 6.5 12.2 8 13.2 9.5 12.2 12 12.2 13.5 12.6V3.4C12 3 9.5 3 8 4z"/><path d="M8 4v9.2"/></svg>News</a><a href="../analysis.html"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4.6" y="4.6" width="6.8" height="6.8" rx="1"/><path d="M6.6 2.4v2.2M9.4 2.4v2.2M6.6 11.4v2.2M9.4 11.4v2.2M2.4 6.6h2.2M2.4 9.4h2.2M11.4 6.6h2.2M11.4 9.4h2.2"/></svg>Analysis</a><a href="../security.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2 3 4v3.6c0 3 2.1 4.9 5 6.2 2.9-1.3 5-3.2 5-6.2V4z"/></svg>Security</a><a href="../weekly.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 4C6.5 3 4 3 2.5 3.4v9.2C4 12.2 6.5 12.2 8 13.2 9.5 12.2 12 12.2 13.5 12.6V3.4C12 3 9.5 3 8 4z"/><path d="M8 4v9.2"/></svg>Weekly</a><a href="../workbench.html"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.4"/><path d="M10.6 5.4 9.1 9.1 5.4 10.6 6.9 6.9z"/></svg>Workbench</a></nav><button class="navbtn navtoggle" id="navtoggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg></button></div></header>
+<main class="wrap">
+<article class="article editorial-article"><p class="crumb"><a href="../index.html">HomeForge</a> / <a href="../security.html">Security</a></p><div class="article-meta">Security · <time datetime="2026-12-30">Dec 30, 2026</time> · HomeForge Editorial</div><h1>Mistral Vibe: When a coding sandbox becomes a sensitive data store</h1>
+<p><strong>HomeForge | Deep dive | December 30, 2026</strong></p>
+<p>Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context. They are convenient because the user does not have to configure a new development environment every time.</p>
+<p>They also need strong security.</p>
+<p>In late December, Mistral told affected users that its investigation had confirmed an unidentified third party gained unauthorized access to a limited number of Vibe sandboxes created on November 3 and 4, 2026. The company stated it could not precisely identify the data present in each affected sandbox or establish what had been copied.</p>
+<p>Potentially exposed material depended on the user's configuration: source repositories, uploaded files and Vibe session content or history might have been present. The company said information shared after November 4 was not affected by this event. <a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/" rel="noopener">BleepingComputer's December reporting, including Mistral's statement</a>.</p>
+<p>This is a confirmed instance of unauthorized access, reported from company notices by an independent security publication. A full public forensic report was not located as of the reporting cutoff. Do not assume the identity of the intruder, that all sandbox contents were copied or that the incident affected every Vibe user.</p>
+<h2>A separate incident from Mistral's May compromise</h2>
+<p>Mistral also confirmed a May software supply-chain incident involving non-core internal repositories, and its September Vibe security advisory described fixes for vulnerabilities involving shell permissions. Those advisories provide relevant security background; they do not establish the cause of the November sandbox incident. <a href="https://trust.mistral.ai/updates" rel="noopener">Mistral Trust Center</a>.</p>
+<p>The distinction matters because bundling unrelated vulnerabilities and incidents together can make a company's disclosure sound more conclusive than the available evidence actually is.</p>
+<h2>What coding-agent users should consider</h2>
+<p>A remote workspace is not automatically harmless simply because it was designed as a temporary workspace. The information placed inside it may be as sensitive as the primary repository.</p>
+<p>Affected users should follow the provider's notice, rotate any potentially exposed secrets through their issuing services and inspect relevant account activity. Organizations should make their remote-agent access narrowly scoped, retain only what is needed and avoid storing production credentials in coding sandboxes.</p>
+<p>As companies adopt more capable AI work agents, the places where those agents work deserve the same attention as the models themselves.</p><hr><p><a href="../security.html">More security articles</a> · <a href="../articles.html">Article archive</a> · <a href="../feed.xml">RSS feed</a></p><p><a href="../articles/ai-security-2026-roundup.html">Explore the 2026 security series</a></p></article>
+</main>
+<footer><div class="wrap">HomeForge is reader-supported; some links are affiliate links (no extra cost to you).<div class="fl"><a href="../index.html">Home</a><a href="../reads.html">Reads</a><a href="../picks.html">The list</a><a href="../learn.html">Guides</a><a href="../articles.html">AI article archive</a><a href="../workbench.html">Workbench</a><a href="https://github.com/estivonponcho/homeforge/blob/main/AFFILIATE-DISCLOSURE.md">Disclosure</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></div></div></footer>
+<script>(function(){var b=document.getElementById("navtoggle"),n=document.getElementById("nav");if(!b||!n)return;function s(o){n.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");}b.addEventListener("click",function(e){e.stopPropagation();s(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))s(false);});document.addEventListener("click",function(e){if(n.classList.contains("open")&&!n.contains(e.target)&&e.target!==b)s(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape")s(false);});})();</script>
+</body>
+</html>

@@ -356,15 +356,13 @@ def page(title, description, canonical, body, root="", jsonld="", social_image="
               "isPartOf": {"@type": "WebSite", "name": "HomeForge", "url": SITE_URL}}
         jsonld = '<script type="application/ld+json">' + json.dumps(ld) + "</script>"
     nav = (f'<a href="{root}index.html">{NAV_ICONS["home"]}Home</a>'
-           f'<a href="{root}reads.html">{NAV_ICONS["reads"]}Reads</a>'
-           f'<a href="{root}picks.html">{NAV_ICONS["list"]}The list</a>'
-           f'<a href="{root}learn.html">{NAV_ICONS["guides"]}Guides</a>'
-           f'<a href="{root}model-watch.html">{NAV_ICONS["model"]}Model Watch</a>'
-           f'<a href="{root}ai-safety.html">{NAV_ICONS["safety"]}AI Safety</a>'
-           f'<a href="{root}resources.html">{NAV_ICONS["watch"]}Watch &amp; build</a>'
-           f'<a href="{root}starter-kit.html">{NAV_ICONS["starter"]}Starter kit</a>')
+           f'<a href="{root}news.html">{NAV_ICONS["reads"]}News</a>'
+           f'<a href="{root}analysis.html">{NAV_ICONS["model"]}Analysis</a>'
+           f'<a href="{root}security.html">{NAV_ICONS["safety"]}Security</a>'
+           f'<a href="{root}weekly.html">{NAV_ICONS["reads"]}Weekly</a>'
+           f'<a href="{root}workbench.html">{NAV_ICONS["guides"]}Workbench</a>')
     foot = (f'<a href="{root}index.html">Home</a><a href="{root}reads.html">Reads</a><a href="{root}picks.html">The list</a>'
-            f'<a href="{root}learn.html">Guides</a>'
+            f'<a href="{root}learn.html">Guides</a><a href="{root}articles.html">AI article archive</a><a href="{root}workbench.html">Workbench</a>'
             f'<a href="https://github.com/{DATA.get("repo","estivonponcho/homeforge")}/blob/main/AFFILIATE-DISCLOSURE.md">Disclosure</a>'
             f'<a href="{root}privacy.html">Privacy</a><a href="{root}terms.html">Terms</a>')
     return f"""<!doctype html>
@@ -709,7 +707,7 @@ def build_reads(guides, projects):
 
 
 def build_sitemap(guides, projects):
-    urls = ["", "reads.html", "picks.html", "learn.html", "model-watch.html", "ai-safety.html", "starter-kit.html", "home-assistant-first-five-automations-checklist.html", "resources.html", "privacy.html", "terms.html"]
+    urls = ["", "news.html", "analysis.html", "security.html", "weekly.html", "articles.html", "workbench.html", "reads.html", "picks.html", "learn.html", "model-watch.html", "ai-safety.html", "starter-kit.html", "home-assistant-first-five-automations-checklist.html", "resources.html", "privacy.html", "terms.html"]
     urls += [p["url"] for p in guides] + [p["url"] for p in projects]
     body = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -721,17 +719,20 @@ def build_sitemap(guides, projects):
 
 def build_feed(guides, projects):
     items = []
-    for p in reversed(guides + projects):
+    for p in sorted(guides + projects, key=lambda p: p.get("published", ""), reverse=True):
         title = _html.escape(p["title"])
         desc = _html.escape(p["desc"])
         url = f'{SITE_URL}{p["url"]}'
+        from datetime import date, datetime, timezone
+        from email.utils import format_datetime
+        pubdate = ("      <pubDate>" + format_datetime(datetime.combine(date.fromisoformat(p["published"]), datetime.min.time(), tzinfo=timezone.utc)) + "</pubDate>\n") if p.get("published") else ""
         items.append(
             "    <item>\n"
             f"      <title>{title}</title>\n"
             f"      <link>{url}</link>\n"
             f"      <guid isPermaLink=\"true\">{url}</guid>\n"
             f"      <description>{desc}</description>\n"
-            "    </item>"
+            + pubdate + "    </item>"
         )
     body = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -739,7 +740,7 @@ def build_feed(guides, projects):
         "  <channel>",
         "    <title>HomeForge</title>",
         f"    <link>{SITE_URL}</link>",
-        "    <description>Practical smart-home, homelab, maker, and local-AI guides.</description>",
+        "    <description>Independent AI news, analysis, security reporting, and practical guides.</description>",
         f'    <atom:link href="{SITE_URL}feed.xml" rel="self" type="application/rss+xml" />',
         *items,
         "  </channel>",
@@ -759,8 +760,11 @@ def main():
     build_model_watch(model_watch)
     build_ai_safety(guides)
     build_reads(guides, projects)
-    build_sitemap(guides, projects)
-    build_feed(guides, projects)
+    import build_editorial
+    import sys
+    editorial = build_editorial.build(sys.modules[__name__])
+    build_sitemap(guides + editorial, projects)
+    build_feed(guides + editorial, projects)
     # Include hand-authored home/landing pages as well as generated articles.
     for document in SITE.rglob("*.html"):
         original = document.read_text(encoding="utf-8")
