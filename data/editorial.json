@@ -158,5 +158,21 @@
     "description": "Just as 2026 was coming to a close, Google confirmed unauthorized access to an AI testing environment. Its December 29 announcement identified activity during…",
     "published": "2026-12-30",
     "featured": false
+  },
+  {
+    "slug": "anthropic-claude-device-fingerprinting-withdrawn-2026-12-29",
+    "title": "Anthropic withdraws Claude's device-check test after privacy backlash",
+    "category": "security",
+    "description": "The company says its fraud-prevention experiment has ended. The episode exposes a difficult boundary between account security and consent.",
+    "published": "2026-12-30",
+    "featured": false
+  },
+  {
+    "slug": "china-comprehensive-ai-law-first-reading-2026-12-30",
+    "title": "China's draft AI law reaches its first reading: what we know and what remains undecided",
+    "category": "news",
+    "description": "A new official summary outlines a national framework for AI development, differentiated oversight and safety liability. It is a proposal, not an enacted law.",
+    "published": "2026-12-30",
+    "featured": false
   }
 ]
