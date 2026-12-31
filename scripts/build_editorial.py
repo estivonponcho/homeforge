@@ -29,12 +29,16 @@ def safe_url(u):
 def articles(core):
     a=json.loads((core.ROOT/"data"/"editorial.json").read_text(encoding="utf-8"))
     seen=set()
-    for item in a:
+    for manifest_order,item in enumerate(a):
+        item["manifest_order"]=manifest_order
         slug=item["slug"]
         assert SLUG.fullmatch(slug) and slug not in seen, f"Invalid/duplicate slug {slug}"
         seen.add(slug)
         assert item["category"] in CATEGORIES and item["description"] and item["title"]
-        date.fromisoformat(item["published"])
+        published=date.fromisoformat(item["published"])
+        if "modified" in item:
+            modified=date.fromisoformat(item["modified"])
+            assert modified>=published, f"Modification predates publication: {slug}"
         assert type(item.get("featured",False)) is bool
         path=core.ROOT/"editorial"/(slug+".md")
         md=path.read_text(encoding="utf-8")
@@ -46,7 +50,8 @@ def articles(core):
         item["url"]="articles/"+slug+".html"
         item["folder"]="articles"
         item["desc"]=item["description"]
-    return sorted(a,key=lambda p:p["published"],reverse=True)
+    # Preserve the owner's actual publication date; append order breaks same-day ties.
+    return sorted(a,key=lambda p:(p["published"],p["manifest_order"]),reverse=True)
 
 def pretty_date(value):
     d=date.fromisoformat(value)
@@ -86,21 +91,26 @@ def build(core):
     for p in a:
         cat=p["category"]
         ld={"@context":"https://schema.org","@type":"NewsArticle" if cat=="news" else "Article","headline":p["title"],"description":p["description"],"datePublished":p["published"],"author":{"@type":"Organization","name":"HomeForge Editorial"},"publisher":{"@type":"Organization","name":"HomeForge"},"mainEntityOfPage":rooturl+p["url"],"articleSection":CATEGORIES[cat]}
+        if p.get("modified"):
+            ld["dateModified"]=p["modified"]
         tail=f'<hr><p><a href="../{HUBS[cat]}">More {CATEGORIES[cat].lower()} articles</a> · <a href="../articles.html">Article archive</a> · <a href="../feed.xml">RSS feed</a></p>'
         if cat=="security":
             tail+='<p><a href="../articles/ai-security-2026-roundup.html">Explore the 2026 security series</a></p>'
         article=f'<article class="article editorial-article"><p class="crumb"><a href="../index.html">HomeForge</a> / <a href="../{HUBS[cat]}">{CATEGORIES[cat]}</a></p><div class="article-meta">{CATEGORIES[cat]} · <time datetime="{p["published"]}">{pretty_date(p["published"])}</time> · HomeForge Editorial</div>{core.md_to_html(p["markdown"])}{tail}</article>'
         render(p["url"],p["title"],p["description"],article,ld,True)
     bycat={c:[p for p in a if p["category"]==c] for c in CATEGORIES}
-    current=[p for p in a if p["slug"] in {"google-gemini-testing-environment-breach-2026","mistral-vibe-sandbox-incident-2026"}]
-    latest=bycat["news"]+current
+    recent_security={"google-gemini-testing-environment-breach-2026","mistral-vibe-sandbox-incident-2026"}
+    latest=[p for p in a if p["category"]=="news" or p["slug"] in recent_security]
     hub("news.html","News","AI news","Verified developments in frontier models, research, products and the industry. Reporting distinguishes announced facts from unresolved questions.",'<h2>Recent reporting</h2>'+cards(latest)+('<p class="section-intro">More daily reports will appear here as substantive developments are verified.</p>' if not bycat["news"] else '')+'<p><a class="more" href="articles.html">Explore the complete archive</a></p>')
     hub("analysis.html","Analysis","AI analysis","Evidence-led explanations of the AI landscape, model competition, research, and the industry’s direction.",cards(bycat["analysis"])+'<p><a class="more" href="model-watch.html">Earlier model comparisons and releases</a></p>')
     hub("security.html","Security","AI security","Incidents, safety research and the practical consequences of increasingly autonomous systems. We distinguish confirmed access, allegations and unknowns.",cards(bycat["security"])+'<p><a class="more" href="ai-safety.html">Prior AI safety research and practical guides</a></p>')
     hub("weekly.html","Weekly recap","The AI week","A concise, sourced weekly briefing on developments that matter across the AI industry.",cards(bycat["weekly"]) if bycat["weekly"] else '<h2>Weekly editions</h2><p class="section-intro">No weekly edition has been published yet. In the meantime, start with our year in review or follow the RSS feed for new stories.</p><p><a class="more" href="articles/2026-ai-year-in-review.html">Read the 2026 year in review</a> <a class="more" href="feed.xml">RSS feed</a></p>')
     archive=''.join(f'<section><h2>{CATEGORIES[c]}</h2>{cards(bycat[c])}</section>' for c in CATEGORIES if bycat[c])
     hub("articles.html","Archive","AI article archive",f"Browse all {len(a)} AI editorial articles, organized by topic and publication date.",archive+'<p><a class="more" href="reads.html">Earlier articles, model guides and build write-ups</a></p>')
-    features=[p for p in a if p.get("featured")][:16] or a[:1]
+    # Keep featured rotation independent of news ordering: on same-date ties retain
+    # original manifest order so that the annual review remains the default.
+    feature_order=sorted(a,key=lambda p:(p["published"],-p["manifest_order"]),reverse=True)
+    features=[p for p in feature_order if p.get("featured")][:16] or feature_order[:1]
     # Keep the annual review the default; each subsequent Monday rotates to the next selected article.
     first=features[0]
     data=[{k:p[k] for k in ("title","url","description")} | {"category":CATEGORIES[p["category"]],"date":pretty_date(p["published"])} for p in features]

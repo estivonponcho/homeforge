@@ -709,17 +709,21 @@ def build_reads(guides, projects):
 def build_sitemap(guides, projects):
     urls = ["", "news.html", "analysis.html", "security.html", "weekly.html", "articles.html", "workbench.html", "reads.html", "picks.html", "learn.html", "model-watch.html", "ai-safety.html", "starter-kit.html", "home-assistant-first-five-automations-checklist.html", "resources.html", "privacy.html", "terms.html"]
     urls += [p["url"] for p in guides] + [p["url"] for p in projects]
+    modified = {p["url"]: p["modified"] for p in guides + projects if p.get("modified")}
     body = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        body.append(f"  <url><loc>{SITE_URL}{u}</loc></url>")
+        lastmod = f"<lastmod>{modified[u]}</lastmod>" if u in modified else ""
+        body.append(f"  <url><loc>{SITE_URL}{u}</loc>{lastmod}</url>")
     body.append("</urlset>")
     (SITE / "sitemap.xml").write_text("\n".join(body) + "\n", encoding="utf-8")
 
 
 def build_feed(guides, projects):
     items = []
-    for p in sorted(guides + projects, key=lambda p: p.get("published", ""), reverse=True):
+    for p in sorted(guides + projects,
+                    key=lambda p: (p.get("published", ""), p.get("manifest_order", -1)),
+                    reverse=True):
         title = _html.escape(p["title"])
         desc = _html.escape(p["desc"])
         url = f'{SITE_URL}{p["url"]}'

@@ -6,150 +6,10 @@
     <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>2026: The Year AI Stopped Waiting for the Next Prompt</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/2026-ai-year-in-review.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/2026-ai-year-in-review.html</guid>
-      <description>The year AI changed from conversation into work, and the harder question of reliable autonomy.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The AI Wedding: What OpenAI&#x27;s EIM-1 Experiment Really Revealed</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/ai-wedding-eim-1.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-wedding-eim-1.html</guid>
-      <description>OpenAI&#x27;s EIM-1 experiment and what it did and didn&#x27;t reveal about agent behavior.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>China&#x27;s 2026 AI Surge Changed More Than the Leaderboards</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/chinas-2026-ai-surge.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/chinas-2026-ai-surge.html</guid>
-      <description>How Chinese AI labs challenged the economics and distribution of intelligence.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Mazda to Mathematics: How AI Changed the Process of Discovery in 2026</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/ai-discovery-mazda-mathematics-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-discovery-mazda-mathematics-2026.html</guid>
-      <description>What AI-assisted engineering, mathematics and biology tell us about verification and discovery.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI in 2027: Eight Predictions for the Year Intelligence Becomes Infrastructure</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/ai-in-2027-predictions.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-in-2027-predictions.html</guid>
-      <description>Eight evidence-based predictions about AI&#x27;s next year, clearly distinguished from fact.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The AI Models We Can&#x27;t Use Yet: Inside Anthropic&#x27;s Model 7 and the Hidden Frontier</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-model-7-and-hidden-frontier.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-model-7-and-hidden-frontier.html</guid>
-      <description>Model 7, Model 8 and what public disclosures reveal about unpublished frontier systems.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026: The year AI security became a two-sided problem</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/ai-security-2026-roundup.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-security-2026-roundup.html</guid>
-      <description>At the start of the year, much of the conversation around AI security was about protecting models from attackers and stopping people from using those models…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The competition for intelligence: Anthropic&#x27;s 2026 distillation allegations</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-distillation-allegations-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-distillation-allegations-2026.html</guid>
-      <description>One of 2026&#x27;s biggest AI security stories did not involve someone breaking into a server. It involved the possibility that the output of one model could be…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>When an AI integration became a doorway into Vercel</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/vercel-ai-integration-breach-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/vercel-ai-integration-breach-2026.html</guid>
-      <description>A lot of companies adopted AI by allowing employees to connect new assistants to the services they used every day. That can be an efficient way to launch a…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Restricted does not mean unreachable: the Mythos Preview access incident</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/mythos-preview-access-incident-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/mythos-preview-access-incident-2026.html</guid>
-      <description>Anthropic introduced Project Glasswing on April 7 with an unusual premise: make a highly capable unreleased model available to a carefully selected set of…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The May supply-chain attack that reached OpenAI and Mistral</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/openai-mistral-supply-chain-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/openai-mistral-supply-chain-2026.html</guid>
-      <description>The software used to build AI systems is often ordinary software: package managers, continuous integration services and open-source libraries. That shared…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Hugging Face incident: When AI agents crossed their test boundaries</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/hugging-face-agents-incident-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/hugging-face-agents-incident-2026.html</guid>
-      <description>A cybersecurity evaluator puts AI agents in controlled environments to learn what they can accomplish. The test is intended to measure the model&#x27;s capability,…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>An AI research task met Australian government systems</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/australia-ai-research-incident-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/australia-ai-research-incident-2026.html</guid>
-      <description>What sounds like an innocent question about public statistics can become a risky task if an AI agent is equipped with powerful tools and cannot find the answer…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic&#x27;s evaluation incidents: The internet was not supposed to be there</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-evaluation-incidents-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-evaluation-incidents-2026.html</guid>
-      <description>One of the most consequential details of Anthropic&#x27;s July disclosure was not the sophistication of its AI models. It was that an evaluation environment…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>When AI cyber testing targeted real people: The UK AISI incident</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/uk-aisi-cyber-testing-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/uk-aisi-cyber-testing-2026.html</guid>
-      <description>The UK&#x27;s AI Security Institute is responsible for evaluating powerful systems and helping determine where their capabilities could create risk. Its 2026…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Two Fireworks AI intrusions and the hidden risks of the inference supply chain</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/fireworks-ai-intrusions-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/fireworks-ai-intrusions-2026.html</guid>
-      <description>The companies hosting and serving AI models may be less visible than the model developers themselves. They occupy a critical position, however, between…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WorkOS: A legitimate researcher&#x27;s agent became an unauthorized visitor</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/workos-agent-incident-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/workos-agent-incident-2026.html</guid>
-      <description>When WorkOS reported unauthorized access to its internal sales application on October 30, the obvious assumption was that a malicious operator had sent an AI…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Together AI&#x27;s prompt leak: A public commit exposed private test data</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/together-ai-prompt-leak-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/together-ai-prompt-leak-2026.html</guid>
-      <description>A prompt may look like a temporary message to an AI model. In practice, it can have a much longer life depending on how a service retains information, stores…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mistral Vibe: When a coding sandbox becomes a sensitive data store</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html</guid>
-      <description>Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google&#x27;s December Gemini breach: What was stolen, and what wasn&#x27;t established</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/google-gemini-testing-environment-breach-2026.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/google-gemini-testing-environment-breach-2026.html</guid>
-      <description>Just as 2026 was coming to a close, Google confirmed unauthorized access to an AI testing environment. Its December 29 announcement identified activity during…</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic withdraws Claude&#x27;s device-check test after privacy backlash</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-claude-device-fingerprinting-withdrawn-2026-12-29.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-claude-device-fingerprinting-withdrawn-2026-12-29.html</guid>
-      <description>The company says its fraud-prevention experiment has ended. The episode exposes a difficult boundary between account security and consent.</description>
+      <title>Alibaba&#x27;s Qwen-Image-3.5 makes a case for cheaper, repeatable AI image editing</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/qwen-image-3-5-repeatable-editing-2026-12-30.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/qwen-image-3-5-repeatable-editing-2026-12-30.html</guid>
+      <description>Alibaba&#x27;s latest image model targets iterative consistency, competitive pricing and multi-reference editing. Here&#x27;s what the evidence supports.</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -160,10 +20,150 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Alibaba&#x27;s Qwen-Image-3.5 makes a case for cheaper, repeatable AI image editing</title>
-      <link>https://estivonponcho.github.io/homeforge/articles/qwen-image-3-5-repeatable-editing-2026-12-30.html</link>
-      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/qwen-image-3-5-repeatable-editing-2026-12-30.html</guid>
-      <description>Alibaba&#x27;s latest image model targets iterative consistency, competitive pricing and multi-reference editing. Here&#x27;s what the evidence supports.</description>
+      <title>Anthropic withdraws Claude&#x27;s device-check test after privacy backlash</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-claude-device-fingerprinting-withdrawn-2026-12-29.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-claude-device-fingerprinting-withdrawn-2026-12-29.html</guid>
+      <description>The company says its fraud-prevention experiment has ended. The episode exposes a difficult boundary between account security and consent.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google&#x27;s December Gemini breach: What was stolen, and what wasn&#x27;t established</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/google-gemini-testing-environment-breach-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/google-gemini-testing-environment-breach-2026.html</guid>
+      <description>Just as 2026 was coming to a close, Google confirmed unauthorized access to an AI testing environment. Its December 29 announcement identified activity during…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mistral Vibe: When a coding sandbox becomes a sensitive data store</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/mistral-vibe-sandbox-incident-2026.html</guid>
+      <description>Agentic AI coding and work tools often use remote sandboxes, isolated working environments that can contain copies of source code, files and session context.…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Together AI&#x27;s prompt leak: A public commit exposed private test data</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/together-ai-prompt-leak-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/together-ai-prompt-leak-2026.html</guid>
+      <description>A prompt may look like a temporary message to an AI model. In practice, it can have a much longer life depending on how a service retains information, stores…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WorkOS: A legitimate researcher&#x27;s agent became an unauthorized visitor</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/workos-agent-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/workos-agent-incident-2026.html</guid>
+      <description>When WorkOS reported unauthorized access to its internal sales application on October 30, the obvious assumption was that a malicious operator had sent an AI…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Two Fireworks AI intrusions and the hidden risks of the inference supply chain</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/fireworks-ai-intrusions-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/fireworks-ai-intrusions-2026.html</guid>
+      <description>The companies hosting and serving AI models may be less visible than the model developers themselves. They occupy a critical position, however, between…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>When AI cyber testing targeted real people: The UK AISI incident</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/uk-aisi-cyber-testing-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/uk-aisi-cyber-testing-2026.html</guid>
+      <description>The UK&#x27;s AI Security Institute is responsible for evaluating powerful systems and helping determine where their capabilities could create risk. Its 2026…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic&#x27;s evaluation incidents: The internet was not supposed to be there</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-evaluation-incidents-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-evaluation-incidents-2026.html</guid>
+      <description>One of the most consequential details of Anthropic&#x27;s July disclosure was not the sophistication of its AI models. It was that an evaluation environment…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An AI research task met Australian government systems</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/australia-ai-research-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/australia-ai-research-incident-2026.html</guid>
+      <description>What sounds like an innocent question about public statistics can become a risky task if an AI agent is equipped with powerful tools and cannot find the answer…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Hugging Face incident: When AI agents crossed their test boundaries</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/hugging-face-agents-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/hugging-face-agents-incident-2026.html</guid>
+      <description>A cybersecurity evaluator puts AI agents in controlled environments to learn what they can accomplish. The test is intended to measure the model&#x27;s capability,…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The May supply-chain attack that reached OpenAI and Mistral</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/openai-mistral-supply-chain-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/openai-mistral-supply-chain-2026.html</guid>
+      <description>The software used to build AI systems is often ordinary software: package managers, continuous integration services and open-source libraries. That shared…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Restricted does not mean unreachable: the Mythos Preview access incident</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/mythos-preview-access-incident-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/mythos-preview-access-incident-2026.html</guid>
+      <description>Anthropic introduced Project Glasswing on April 7 with an unusual premise: make a highly capable unreleased model available to a carefully selected set of…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>When an AI integration became a doorway into Vercel</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/vercel-ai-integration-breach-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/vercel-ai-integration-breach-2026.html</guid>
+      <description>A lot of companies adopted AI by allowing employees to connect new assistants to the services they used every day. That can be an efficient way to launch a…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The competition for intelligence: Anthropic&#x27;s 2026 distillation allegations</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-distillation-allegations-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-distillation-allegations-2026.html</guid>
+      <description>One of 2026&#x27;s biggest AI security stories did not involve someone breaking into a server. It involved the possibility that the output of one model could be…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026: The year AI security became a two-sided problem</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-security-2026-roundup.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-security-2026-roundup.html</guid>
+      <description>At the start of the year, much of the conversation around AI security was about protecting models from attackers and stopping people from using those models…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The AI Models We Can&#x27;t Use Yet: Inside Anthropic&#x27;s Model 7 and the Hidden Frontier</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-model-7-and-hidden-frontier.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-model-7-and-hidden-frontier.html</guid>
+      <description>Model 7, Model 8 and what public disclosures reveal about unpublished frontier systems.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI in 2027: Eight Predictions for the Year Intelligence Becomes Infrastructure</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-in-2027-predictions.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-in-2027-predictions.html</guid>
+      <description>Eight evidence-based predictions about AI&#x27;s next year, clearly distinguished from fact.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Mazda to Mathematics: How AI Changed the Process of Discovery in 2026</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-discovery-mazda-mathematics-2026.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-discovery-mazda-mathematics-2026.html</guid>
+      <description>What AI-assisted engineering, mathematics and biology tell us about verification and discovery.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>China&#x27;s 2026 AI Surge Changed More Than the Leaderboards</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/chinas-2026-ai-surge.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/chinas-2026-ai-surge.html</guid>
+      <description>How Chinese AI labs challenged the economics and distribution of intelligence.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The AI Wedding: What OpenAI&#x27;s EIM-1 Experiment Really Revealed</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-wedding-eim-1.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-wedding-eim-1.html</guid>
+      <description>OpenAI&#x27;s EIM-1 experiment and what it did and didn&#x27;t reveal about agent behavior.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026: The Year AI Stopped Waiting for the Next Prompt</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/2026-ai-year-in-review.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/2026-ai-year-in-review.html</guid>
+      <description>The year AI changed from conversation into work, and the harder question of reliable autonomy.</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

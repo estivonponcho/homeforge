@@ -157,7 +157,8 @@
     "category": "security",
     "description": "Just as 2026 was coming to a close, Google confirmed unauthorized access to an AI testing environment. Its December 29 announcement identified activity during…",
     "published": "2026-12-30",
-    "featured": false
+    "featured": false,
+    "modified": "2026-12-30"
   },
   {
     "slug": "anthropic-claude-device-fingerprinting-withdrawn-2026-12-29",
