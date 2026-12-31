@@ -6,6 +6,20 @@
     <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Alibaba&#x27;s Qwen-Audio-4 brings voice agents into the conversation</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/qwen-audio-4-voice-agents-2026-12-31.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/qwen-audio-4-voice-agents-2026-12-31.html</guid>
+      <description>Alibaba&#x27;s four new hosted speech services include full-duplex voice dialogue and task delegation. What makes the launch important, and what still needs testing.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft&#x27;s year-end AI security guidance exposes a blind spot in business integrations</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/microsoft-ai-security-integration-guidance-2026-12-31.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/microsoft-ai-security-integration-guidance-2026-12-31.html</guid>
+      <description>A year-end defensive update connects application identity risk and a separate runtime vulnerability, without treating either as a new AI breach.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Alibaba&#x27;s Qwen-Image-3.5 makes a case for cheaper, repeatable AI image editing</title>
       <link>https://estivonponcho.github.io/homeforge/articles/qwen-image-3-5-repeatable-editing-2026-12-30.html</link>
       <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/qwen-image-3-5-repeatable-editing-2026-12-30.html</guid>

@@ -183,5 +183,21 @@
     "description": "Alibaba's latest image model targets iterative consistency, competitive pricing and multi-reference editing. Here's what the evidence supports.",
     "published": "2026-12-30",
     "featured": false
+  },
+  {
+    "slug": "microsoft-ai-security-integration-guidance-2026-12-31",
+    "title": "Microsoft's year-end AI security guidance exposes a blind spot in business integrations",
+    "description": "A year-end defensive update connects application identity risk and a separate runtime vulnerability, without treating either as a new AI breach.",
+    "category": "security",
+    "published": "2026-12-31",
+    "featured": false
+  },
+  {
+    "slug": "qwen-audio-4-voice-agents-2026-12-31",
+    "title": "Alibaba's Qwen-Audio-4 brings voice agents into the conversation",
+    "description": "Alibaba's four new hosted speech services include full-duplex voice dialogue and task delegation. What makes the launch important, and what still needs testing.",
+    "category": "news",
+    "published": "2026-12-31",
+    "featured": false
   }
 ]
