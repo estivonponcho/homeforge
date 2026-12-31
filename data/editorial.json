@@ -174,5 +174,13 @@
     "description": "A new official summary outlines a national framework for AI development, differentiated oversight and safety liability. It is a proposal, not an enacted law.",
     "published": "2026-12-30",
     "featured": false
+  },
+  {
+    "slug": "qwen-image-3-5-repeatable-editing-2026-12-30",
+    "title": "Alibaba's Qwen-Image-3.5 makes a case for cheaper, repeatable AI image editing",
+    "category": "news",
+    "description": "Alibaba's latest image model targets iterative consistency, competitive pricing and multi-reference editing. Here's what the evidence supports.",
+    "published": "2026-12-30",
+    "featured": false
   }
 ]

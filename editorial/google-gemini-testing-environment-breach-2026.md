@@ -17,10 +17,16 @@ An employee-credential-related weakness is a familiar security issue. The asset 
 
 There is no basis in the current disclosure for saying this was an autonomous agent attack. The story instead illustrates the persistence of traditional identity and infrastructure security problems alongside emerging AI-specific ones.
 
+## December 30 update: Report of attempted intrusion at Anthropic
+
+[Reuters reported on December 30](https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/) that Anthropic thwarted similar intrusion attempts, according to an unnamed source familiar with the matter. The source reported no indication of theft or impact to Anthropic's code, model weights or customer and employee information. Reuters could not determine whether the attempts and the Google incident involved the same actor.
+
+This is additional reporting on an attempted intrusion, not a confirmed second theft. Google has described broader attempts against other AI companies without naming them. The new report reinforces the importance of protecting the infrastructure used to develop and test models; it does not establish that a coordinated campaign, common perpetrator or model-weight theft occurred.
+
 ## Looking into 2027
 
 As the investigation evolves, readers should watch for clarification of the exact code affected, the scope of impact and any revised security findings. Organizations can take practical steps even before the complete forensic account is available: protect and continuously monitor identities, separate development from deployment, and limit access to valuable intellectual property.
 
 The final major disclosure of 2026 makes one point clear. Frontier AI platforms cannot solve cybersecurity purely by making their models safer. The conventional infrastructure around the models must be just as secure.
 
-*This is a developing story. Reporting reflects Google's December 29 disclosure, checked December 30, 2026.*
+*This is a developing story. Reporting reflects Google's December 29 disclosure and Reuters' December 30 report.*
