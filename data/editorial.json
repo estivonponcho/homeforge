@@ -199,5 +199,13 @@
     "category": "news",
     "published": "2026-12-31",
     "featured": false
+  },
+  {
+    "slug": "ai-cryptography-migration-timeline-2026-12-31",
+    "title": "AI cryptography discoveries bring the US deadline for encryption migration forward",
+    "category": "security",
+    "description": "The December 30 federal advisory and revised NIST schedule identify cryptographic migration priorities after AI-assisted mathematical discoveries.",
+    "published": "2026-12-31",
+    "featured": false
   }
 ]

@@ -6,6 +6,13 @@
     <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AI cryptography discoveries bring the US deadline for encryption migration forward</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/ai-cryptography-migration-timeline-2026-12-31.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-cryptography-migration-timeline-2026-12-31.html</guid>
+      <description>The December 30 federal advisory and revised NIST schedule identify cryptographic migration priorities after AI-assisted mathematical discoveries.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Alibaba&#x27;s Qwen-Audio-4 brings voice agents into the conversation</title>
       <link>https://estivonponcho.github.io/homeforge/articles/qwen-audio-4-voice-agents-2026-12-31.html</link>
       <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/qwen-audio-4-voice-agents-2026-12-31.html</guid>
