@@ -224,5 +224,21 @@
     "category": "security",
     "published": "2027-01-01",
     "featured": false
+  },
+  {
+    "slug": "river-1-base-open-weight-efficiency-2027-01-01",
+    "title": "River AI releases a 2.66-trillion-parameter base model, but the real story is sparse compute",
+    "description": "River reports a highly sparse open-weight foundation model trained by a small team. Its checkpoint is available, but the claimed economics and capability need independent validation.",
+    "category": "news",
+    "published": "2027-01-01",
+    "featured": false
+  },
+  {
+    "slug": "grok-5-beta-independent-evaluation-2027-01-01",
+    "title": "Grok 5 enters beta with a major jump in independent agent benchmarks",
+    "description": "Artificial Analysis reports a substantial performance increase over Grok 4.7, including knowledge-work and terminal tasks, while access remains restricted.",
+    "category": "news",
+    "published": "2027-01-01",
+    "featured": false
   }
 ]

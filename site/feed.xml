@@ -6,6 +6,20 @@
     <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Grok 5 enters beta with a major jump in independent agent benchmarks</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/grok-5-beta-independent-evaluation-2027-01-01.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/grok-5-beta-independent-evaluation-2027-01-01.html</guid>
+      <description>Artificial Analysis reports a substantial performance increase over Grok 4.7, including knowledge-work and terminal tasks, while access remains restricted.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>River AI releases a 2.66-trillion-parameter base model, but the real story is sparse compute</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/river-1-base-open-weight-efficiency-2027-01-01.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/river-1-base-open-weight-efficiency-2027-01-01.html</guid>
+      <description>River reports a highly sparse open-weight foundation model trained by a small team. Its checkpoint is available, but the claimed economics and capability need independent validation.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Anthropic discloses Claude chat titles and some location data were shared with a fraud-prevention vendor</title>
       <link>https://estivonponcho.github.io/homeforge/articles/anthropic-sift-privacy-disclosure-2027-01-01.html</link>
       <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-sift-privacy-disclosure-2027-01-01.html</guid>
