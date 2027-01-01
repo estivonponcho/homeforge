@@ -6,6 +6,20 @@
     <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Anthropic discloses Claude chat titles and some location data were shared with a fraud-prevention vendor</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/anthropic-sift-privacy-disclosure-2027-01-01.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/anthropic-sift-privacy-disclosure-2027-01-01.html</guid>
+      <description>Anthropic says an unintended transfer to Sift included titles, some page addresses and limited mobile location data; it has announced a broader vendor review.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New York&#x27;s RAISE Act takes effect, putting frontier AI safety incidents on a 72-hour reporting clock</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/new-york-raise-act-effective-2027-01-01.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/new-york-raise-act-effective-2027-01-01.html</guid>
+      <description>The law introduces reporting and transparency duties for covered frontier developers, with a separate 24-hour rule for imminent physical harm.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>AI cryptography discoveries bring the US deadline for encryption migration forward</title>
       <link>https://estivonponcho.github.io/homeforge/articles/ai-cryptography-migration-timeline-2026-12-31.html</link>
       <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/ai-cryptography-migration-timeline-2026-12-31.html</guid>

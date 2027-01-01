@@ -174,7 +174,8 @@
     "category": "news",
     "description": "A new official summary outlines a national framework for AI development, differentiated oversight and safety liability. It is a proposal, not an enacted law.",
     "published": "2026-12-30",
-    "featured": false
+    "featured": false,
+    "modified": "2027-01-01"
   },
   {
     "slug": "qwen-image-3-5-repeatable-editing-2026-12-30",
@@ -206,6 +207,22 @@
     "category": "security",
     "description": "The December 30 federal advisory and revised NIST schedule identify cryptographic migration priorities after AI-assisted mathematical discoveries.",
     "published": "2026-12-31",
+    "featured": false
+  },
+  {
+    "slug": "new-york-raise-act-effective-2027-01-01",
+    "title": "New York's RAISE Act takes effect, putting frontier AI safety incidents on a 72-hour reporting clock",
+    "description": "The law introduces reporting and transparency duties for covered frontier developers, with a separate 24-hour rule for imminent physical harm.",
+    "category": "news",
+    "published": "2027-01-01",
+    "featured": false
+  },
+  {
+    "slug": "anthropic-sift-privacy-disclosure-2027-01-01",
+    "title": "Anthropic discloses Claude chat titles and some location data were shared with a fraud-prevention vendor",
+    "description": "Anthropic says an unintended transfer to Sift included titles, some page addresses and limited mobile location data; it has announced a broader vendor review.",
+    "category": "security",
+    "published": "2027-01-01",
     "featured": false
   }
 ]
