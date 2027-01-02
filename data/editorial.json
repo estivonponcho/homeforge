@@ -248,5 +248,13 @@
     "description": "Controlled tests reported plaintext Git changes despite analytics opt-out; OpenAI says the feature was disabled and affected data is being deleted.",
     "published": "2027-01-01",
     "featured": false
+  },
+  {
+    "slug": "arcee-neo-sparse-looped-base-models-2027-01-02",
+    "title": "Arcee releases Neo base models that repeat layers instead of adding more weights",
+    "category": "news",
+    "description": "Arcee's two downloadable base models explore sparse experts and repeated layers. The reported coding gains need independent testing.",
+    "published": "2027-01-02",
+    "featured": false
   }
 ]
