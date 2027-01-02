@@ -240,5 +240,13 @@
     "category": "news",
     "published": "2027-01-01",
     "featured": false
+  },
+  {
+    "slug": "codex-analytics-opt-out-bug-2027-01-01",
+    "title": "Codex desktop analytics bug sent code changes despite opt-out, OpenAI says",
+    "category": "security",
+    "description": "Controlled tests reported plaintext Git changes despite analytics opt-out; OpenAI says the feature was disabled and affected data is being deleted.",
+    "published": "2027-01-01",
+    "featured": false
   }
 ]

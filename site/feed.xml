@@ -6,6 +6,13 @@
     <description>Independent AI news, analysis, security reporting, and practical guides.</description>
     <atom:link href="https://estivonponcho.github.io/homeforge/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Codex desktop analytics bug sent code changes despite opt-out, OpenAI says</title>
+      <link>https://estivonponcho.github.io/homeforge/articles/codex-analytics-opt-out-bug-2027-01-01.html</link>
+      <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/codex-analytics-opt-out-bug-2027-01-01.html</guid>
+      <description>Controlled tests reported plaintext Git changes despite analytics opt-out; OpenAI says the feature was disabled and affected data is being deleted.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Grok 5 enters beta with a major jump in independent agent benchmarks</title>
       <link>https://estivonponcho.github.io/homeforge/articles/grok-5-beta-independent-evaluation-2027-01-01.html</link>
       <guid isPermaLink="true">https://estivonponcho.github.io/homeforge/articles/grok-5-beta-independent-evaluation-2027-01-01.html</guid>
